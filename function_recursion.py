@@ -51,4 +51,17 @@ def cal_product(a,b):
     return product
 cal_product(10,20)
 cal_product(7,2)
+
+#w]WAF  to print the  lenght of a list (list is the parameter)
+heroes=["thor", "ironman", "hulk","captain","american"]
+cities=["delhi", "mumbai","jaipur","agra"]
+def print_len(list):
+    print("length of the list is:", len(list))
+
+print_len(heroes)
+print_len(cities)
+
+    
+
+    
     
