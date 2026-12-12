@@ -73,3 +73,5 @@ print("your deatails are:")
 print("name is :", name)
 print("age is :", age)
 print("marks is :", marks)
+
+print("aditi rohal")
