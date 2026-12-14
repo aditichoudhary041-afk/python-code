@@ -1,5 +1,4 @@
 # 🐍 Python Programming
-
 Welcome to my Python Programming Repository!
 i'm aditi
 This repository contains Python programs, programming concepts, practice exercises, and projects.
