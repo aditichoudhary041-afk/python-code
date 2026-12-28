@@ -3,5 +3,15 @@
         "item": "notebook",
         "amount": 100.0,
         "category": "education"
+    },
+    {
+        "item": "notebook",
+        "amount": 100.0,
+        "category": "persnol"
+    },
+    {
+        "item": "notebook",
+        "amount": 100.0,
+        "category": "persnal"
     }
 ]
