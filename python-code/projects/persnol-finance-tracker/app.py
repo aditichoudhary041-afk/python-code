@@ -3,6 +3,7 @@ class Expensetracker:
     def __init__(self):
         self.expense=[]
         self.budget=0
+        self.load_expenses()
 
     def display_menu(self):
         print("="*40)
@@ -119,12 +120,26 @@ class Expensetracker:
         self.expense.append(expense)
 
         print("Expense added successfully!")   
+        self.save_expenses()
+        
+
 
     def save_expenses(self):
         with open("expenses.json", "w") as file:
             json.dump(self.expense, file, indent=4)
 
-        print("Expenses saved successfully!")          
+        print("Expenses saved successfully!")         
+
+
+    def load_expenses(self):
+        try:
+            with open("expenses.json", "r") as file:
+                self.expense = json.load(file)
+
+        except FileNotFoundError:
+            self.expense = []
+
+        print("Expenses loaded successfully!")         
 
 tracker=Expensetracker()
 tracker.run()

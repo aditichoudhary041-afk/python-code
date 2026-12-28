@@ -1,1 +1,7 @@
-[]
+[
+    {
+        "item": "notebook",
+        "amount": 100.0,
+        "category": "education"
+    }
+]
